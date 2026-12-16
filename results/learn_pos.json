@@ -1,0 +1,146 @@
+{
+ "wv": [
+  0.15,
+  0.261,
+  -0.654,
+  0.15,
+  -0.379,
+  -0.636,
+  0.207,
+  -0.538,
+  0.371,
+  0.374,
+  0.267
+ ],
+ "uv": [
+  0.193,
+  -0.126
+ ],
+ "h": 2,
+ "grid_mean": 3.8675,
+ "cells": [
+  {
+   "p_stale": 0.2,
+   "q_correct": 0.4,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.2,
+   "q_correct": 0.55,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.2,
+   "q_correct": 0.7,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.2,
+   "q_correct": 0.85,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.4,
+   "q_correct": 0.4,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.4,
+   "q_correct": 0.55,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.4,
+   "q_correct": 0.7,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.4,
+   "q_correct": 0.85,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.55,
+   "q_correct": 0.4,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.55,
+   "q_correct": 0.55,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.55,
+   "q_correct": 0.7,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.55,
+   "q_correct": 0.85,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.75,
+   "q_correct": 0.4,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.75,
+   "q_correct": 0.55,
+   "score": 3.38
+  },
+  {
+   "p_stale": 0.75,
+   "q_correct": 0.7,
+   "score": 3.9
+  },
+  {
+   "p_stale": 0.75,
+   "q_correct": 0.85,
+   "score": 3.9
+  }
+ ],
+ "fresh_seeds_200_204_h2_mean": {
+  "learned_pos": 3.731,
+  "greedy_tool": 3.762,
+  "risk": 3.762
+ },
+ "h_sweep_seeds_100_104": {
+  "h1": {
+   "learned_pos": 3.9,
+   "greedy_tool": 3.7,
+   "risk": 3.7
+  },
+  "h2": {
+   "learned_pos": 3.867,
+   "greedy_tool": 3.867,
+   "risk": 3.842
+  },
+  "h3": {
+   "learned_pos": 3.705,
+   "greedy_tool": 3.643,
+   "risk": 3.603
+  }
+ },
+ "h_sweep_seeds_200_204": {
+  "h1": {
+   "learned_pos": 3.9,
+   "greedy_tool": 3.867,
+   "risk": 3.855
+  },
+  "h2": {
+   "learned_pos": 3.731,
+   "greedy_tool": 3.762,
+   "risk": 3.762
+  },
+  "h3": {
+   "learned_pos": 3.521,
+   "greedy_tool": 3.506,
+   "risk": 3.539
+  }
+ },
+ "hand_weights_h2": {
+  "seeds_100_104": 3.812,
+  "seeds_200_204": 3.566
+ }
+}

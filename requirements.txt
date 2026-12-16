@@ -1,0 +1,5 @@
+numpy
+dimod>=0.12
+dwave-samplers>=1.8
+pulp>=4.2
+highspy>=1.5
