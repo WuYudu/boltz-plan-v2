@@ -1,5 +1,5 @@
-"""观察后最优方案的解析期望：利用 (stale, fit) 的闭式结构，在翻转后的 stale 集合上选 plan。
-解析求 E[V_after_obs]：不枚举 2^m 全部翻转，逐个 stale 槽独立给贡献期望。"""
+"""方向 1 精确化：观察后最优方案 = 按 (stale,fit) 闭式结构在"翻转后的 stale 集合"上选 plan。
+解析求 E[V_after_obs] —— 不用枚举 2^m 全部翻转，逐个 stale 槽独立给贡献期望。"""
 import copy, random
 import learn_energy as LE, risk_energy as R, world
 
@@ -13,7 +13,7 @@ def feats5(w, acts, a):
             (1.0 if s.stale else 0.0), p.value * (1.0 if s.stale else 0.0)]
 LE.feats = feats5
 
-# 观察后的最优方案只取决于每个槽观察后是否 stale，这里用精确枚举做对照验证
+# 观察后的最优方案只取决于每个槽"观察后 stale 与否"，我们直接用精确枚举做对照验证
 
 def contrib(w, pair):
     pi, si = pair

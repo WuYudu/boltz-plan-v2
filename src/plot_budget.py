@@ -1,4 +1,4 @@
-"""读 results/budget_alloc_24.csv 画预算分配曲线。"""
+"""Draw the budget allocation curve from results/budget_alloc_24.csv."""
 import csv
 import os
 

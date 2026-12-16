@@ -1,4 +1,4 @@
-"""30 个实例上 k=0 与 k=1 观察的对比，看 66%→80% 的提升是否稳定。"""
+"""方向 1（续）：30 个实例上重复 k=0 vs k=1 观察的对比，看 66%→80% 是否稳定。"""
 import copy, random
 import learn_energy as LE, risk_energy as R, world
 

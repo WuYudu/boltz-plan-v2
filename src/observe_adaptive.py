@@ -1,4 +1,4 @@
-"""自适应观察策略：每步比较现在放和再观察一次的期望收益。"""
+"""方向 1（续）：自适应观察策略——每步比较“现在放”和“再观察一次”的期望收益。"""
 import copy, random
 import learn_energy as LE, risk_energy as R, world
 

@@ -1,0 +1,59 @@
+{
+ "A": 192,
+ "targets": {
+  "chimera": [
+   960,
+   14880
+  ],
+  "neutral": [
+   960,
+   5452
+  ]
+ },
+ "source": [
+  {
+   "S": 1,
+   "n": 192,
+   "edges": 18336,
+   "maxdeg": 191,
+   "mindeg": 191,
+   "clique_every_step": 192
+  },
+  {
+   "S": 2,
+   "n": 384,
+   "edges": 73536,
+   "maxdeg": 383,
+   "mindeg": 383,
+   "clique_every_step": 192
+  },
+  {
+   "S": 3,
+   "n": 576,
+   "edges": 128928,
+   "maxdeg": 575,
+   "mindeg": 384,
+   "clique_every_step": 192
+  },
+  {
+   "S": 4,
+   "n": 768,
+   "edges": 184512,
+   "maxdeg": 576,
+   "mindeg": 385,
+   "clique_every_step": 192
+  },
+  {
+   "S": 5,
+   "n": 960,
+   "edges": 240288,
+   "maxdeg": 577,
+   "mindeg": 386,
+   "clique_every_step": 192
+  }
+ ],
+ "try": {
+  "chimera": "False",
+  "neutral": "False"
+ }
+}

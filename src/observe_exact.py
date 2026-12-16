@@ -1,4 +1,4 @@
-"""k=1 的精确期望：枚举观察结果的全部 2^m 种翻转，替代 MC 估计。"""
+"""方向 1（续）：k=1 的精确期望（枚举观察结果的全部 2^m 种翻转），替换 MC 估计。"""
 import copy, itertools, random
 import learn_energy as LE, risk_energy as R, world
 
