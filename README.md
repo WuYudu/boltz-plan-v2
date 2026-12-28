@@ -247,3 +247,30 @@ dense60 泛化更稳，整体均分与旧模型持平略好；矩阵结构上的
     python src/plot_budget_full.py
 
 PYTHONPATH 指向 src；依赖 numpy、dimod、dwave-samplers、pulp、highspy；嵌入测试另需 minorminer、networkx。
+
+## 基线对比（2026-12-29）
+12×12 台面（16 格 × 5 种子 = 80 次闭环，h=2，S=4，预算 18s；`episode_fixed`）：
+| 方法 | 均分 |
+|---|---|
+| Ours-dense20 | **3.9000** |
+| Ours-dense60 | **3.9000** |
+| Greedy-tool | 3.8675 |
+| Risk-greedy | 3.8425 |
+| SA-hand | 3.8500 |
+| Tabu | 3.8675 |
+
+24×24 台面（4 格 × 3 种子 = 12 次闭环，h=2，S=2，预算 22s；初步）：
+| 方法 | 均分 |
+|---|---|
+| Ours-dense20 | **3.7000** |
+| Ours-dense60 | 3.1000 |
+| Greedy-tool | 2.0000 |
+| Risk-greedy | 2.0000 |
+| SA-hand | 1.9417 |
+| Tabu | 1.9333 |
+
+复现：
+    python src/baseline_compare.py --suite 12
+    python src/baseline_compare.py --suite 24 --S 2 --budget 22
+
+结果文件：`results/baseline_compare_12x12*.json`、`results/baseline_compare_24x24_b22_3seed*.json`。
