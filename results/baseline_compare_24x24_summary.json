@@ -1,0 +1,56 @@
+{
+  "Ours-dense20": {
+    "mean": 3.82,
+    "min": 3.1,
+    "max": 4.0,
+    "spoiled": 0,
+    "placed": 22,
+    "replans": 12.6,
+    "seconds": 410.85
+  },
+  "Ours-dense60": {
+    "mean": 3.1,
+    "min": 3.1,
+    "max": 3.1,
+    "spoiled": 0,
+    "placed": 22,
+    "replans": 12,
+    "seconds": 337.66
+  },
+  "SA-hand": {
+    "mean": 2.16,
+    "min": 1.8,
+    "max": 2.9,
+    "spoiled": 0,
+    "placed": 19.4625,
+    "replans": 9.85,
+    "seconds": 338.36
+  },
+  "Greedy-tool": {
+    "mean": 2.18,
+    "min": 2.0,
+    "max": 2.9,
+    "spoiled": 0,
+    "placed": 20,
+    "replans": 10,
+    "seconds": 0.25
+  },
+  "Risk-greedy": {
+    "mean": 2.18,
+    "min": 2.0,
+    "max": 2.9,
+    "spoiled": 0,
+    "placed": 20,
+    "replans": 10,
+    "seconds": 0.26
+  },
+  "Tabu": {
+    "mean": 2.14,
+    "min": 1.8,
+    "max": 2.9,
+    "spoiled": 0,
+    "placed": 19.6,
+    "replans": 9.8,
+    "seconds": 1.9
+  }
+}

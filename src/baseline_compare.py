@@ -25,8 +25,8 @@ RES = os.path.join(HERE, "..", "results")
 CELLS12 = [(p, q) for p in (0.2, 0.4, 0.55, 0.75)
            for q in (0.4, 0.55, 0.7, 0.85)]
 SEEDS12 = [100, 101, 102, 103, 104]
-CELLS24 = [(0.2, 0.4), (0.55, 0.55), (0.75, 0.4), (0.75, 0.55)]
-SEEDS24 = [100, 101, 102, 103, 104]
+CELLS24 = CELLS12
+SEEDS24 = SEEDS12
 
 
 def episode_fixed(world, backend, h=2, budget_s=18.0, steps=40, seed=0, p_fix=0.55):
@@ -75,7 +75,7 @@ def makers(S, dense20, dense60):
 
 
 def evaluate(cells, seeds, n_part, S, out_csv, out_summary, quick=False,
-             budget_s=18.0):
+             budget_s=18.0, only=None):
     if quick:
         cells = cells[:2]
         seeds = seeds[:2]
@@ -85,6 +85,8 @@ def evaluate(cells, seeds, n_part, S, out_csv, out_summary, quick=False,
     allrows = []
     summary = {}
     for name, mk in mks.items():
+        if only and name not in only:
+            continue
         t0 = time.time()
         rows = []
         for p, q in cells:
@@ -124,6 +126,7 @@ def main():
     ap.add_argument("--quick", action="store_true")
     ap.add_argument("--S", type=int, default=0)
     ap.add_argument("--budget", type=float, default=0.0)
+    ap.add_argument("--only", nargs="*", default=None)
     args = ap.parse_args()
     if args.suite == "12":
         S = args.S or 4
@@ -143,7 +146,7 @@ def main():
         out_csv = out_csv.replace(".csv", "_quick.csv")
         out_sum = out_sum.replace(".json", "_quick.json")
     evaluate(cells, seeds, n, S, out_csv, out_sum, quick=args.quick,
-             budget_s=budget)
+             budget_s=budget, only=args.only)
     print("saved", out_csv, out_sum)
 
 
