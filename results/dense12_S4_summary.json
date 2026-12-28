@@ -1,0 +1,98 @@
+{
+  "tag": "dense12_S4",
+  "model": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\qc-embodied-research\\boltz_plan_repo\\results\\learn_dense.json",
+  "n_seeds": 20,
+  "npart": 12,
+  "nslot": 12,
+  "S": 4,
+  "qubo": {
+    "inf": {
+      "same_rate": 1.0,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "4": {
+      "same_rate": 0.7,
+      "sel_score": 0.29,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "5": {
+      "same_rate": 0.75,
+      "sel_score": 0.29,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "6": {
+      "same_rate": 0.7,
+      "sel_score": 0.29,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "7": {
+      "same_rate": 0.6,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "8": {
+      "same_rate": 0.85,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "10": {
+      "same_rate": 0.85,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "12": {
+      "same_rate": 0.85,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "14": {
+      "same_rate": 0.8,
+      "sel_score": 0.285,
+      "pool_best": 0.33,
+      "worse_rate": 0.0,
+      "mean_loss": 0.0,
+      "max_loss": 0.0
+    },
+    "need_bits_median": 7,
+    "need_bits_min": 5,
+    "need_bits_max": 10
+  },
+  "ising": {
+    "same_rate_int8": 0.0,
+    "exact_energy_check_maxerr": 7e-12,
+    "sel_score": -0.37,
+    "pool_best": 0.33,
+    "base_score": 0.285,
+    "worse_rate": 0.6,
+    "mean_loss": 0.695,
+    "max_loss": 2.8,
+    "need_bits_j_median": 10,
+    "need_bits_j_max": 13,
+    "min_gap_j_norm_median": 0.0052618
+  }
+}

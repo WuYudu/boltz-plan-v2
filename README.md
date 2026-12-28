@@ -111,9 +111,29 @@ h≥2 时学到的能量在 16/16 个格子上都超过保守贪心 5% 以上（
 
 复现：`python src/eval_pos.py --h 2 --which trained`；换种子加 `--seeds 200,201,202,203,204`。逐格数字在 `results/learn_pos.json`。
 
-## CIM 定点精度闸门
+## CIM 定点精度闸门（稠密二阶版）
 
-系数归一到 [-1,1] 再量化：6 位定点即可，argmin 100% 不变。
+`src/dense_cim.py` 对 `learn_dense` 的 QUBO 做两件事：
+1. QUBO 系数归一到 [-1,1] 后做 m 位定点量化（m=4..14），在同一实例的候选计划池上比较 argmin；
+2. 按开物 SDK 的规则转 Ising（`Q_s=(Q+Q.T)/8`，线性项进辅助自旋，与 `kw.core.qubo_matrix_to_ising_matrix` 逐项一致），
+   再按 8 位有符号整数 [-127,127] 量化，比较 argmin。
+
+结果（12×12 台面、S=4、20 种子；`results/dense12_S4_*.csv`、`results/dense60_12x12_S4_*.csv`）：
+
+- QUBO 定点：dense20 在 4–14 位的选中解真分都不低于浮点 argmin（worse=0%，均值 0.285–0.290，pool_best 0.330）；
+  严格“同一条计划”的 same 率 60–85%，主要是候选池里有同分/近同分计划，argmin 索引不稳定。
+  dense60 在 8 位时 same=95%、worse=0%；4/6 位各有 1/20 种子 worse=5%。
+- Ising 8 位：same=0%；dense20 选中解平均真分 -0.370（浮点 0.285，pool_best 0.330），60% 种子变差；
+  dense60 为 -0.265、50% 变差。原因是转换后辅助自旋的耦合把 `max|J|` 推到 ~35，
+  而可学习二阶系数只有 ~10^-2 量级，8 位步长 ~0.27 把可学习项全部量化掉；
+  24×24、S=5 的导出实例 `max|J|=153.7`，问题更严重。要过 8 位 Ising 闸门需要改变编码/罚权重结构或换更高精度硬件。
+- 24×24、S=5、960 变量（转 Ising 后 961 自旋）的导出文件在 `results/cim_export_24x24_S5/`：
+  `qubo_upper.npy`、`ising_float.npy`、`ising_int8.npy`、`meta.json`（含动作映射、系数约定、bias、scale）。
+
+复现：
+
+    python src/dense_cim.py --gate --weights results/learn_dense.json --tag dense12_S4
+    python src/dense_cim.py --export --weights results/learn_dense60.json --npart 24 --nslot 24 --S 5 --out-dir results/cim_export_24x24_S5
 
 
 ## 自旋预算怎么分：只排序、只采样、两层
@@ -211,7 +231,7 @@ dense60 泛化更稳，整体均分与旧模型持平略好；矩阵结构上的
 ## 目录
 
     src/          场景、后端接口、QUBO 编码、闭环、学能量、观察策略、CIM 闸门、预算分配、稠密二阶与 960 比特嵌入
-    results/      norm_gate.csv、phase_*.csv、learn_pos.json、learn_dense*.json、dense_ablation.csv、dense_stats.json、budget_alloc_24*.csv、baseline_24_full.csv、exact24.csv、hand24.csv、reads24.csv、embed_budget.json
+    results/      norm_gate.csv、phase_*.csv、learn_pos.json、learn_dense*.json、dense_ablation.csv、dense_stats.json、dense12_S4_*.csv/json、dense60_12x12_S4_*.csv/json、cim_export_24x24_S5/、budget_alloc_24*.csv、baseline_24_full.csv、exact24.csv、hand24.csv、reads24.csv、embed_budget.json
     figures/      budget_alloc.png、budget_alloc_full.png
 
 ## 跑
