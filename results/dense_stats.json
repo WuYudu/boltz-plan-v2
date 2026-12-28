@@ -1,0 +1,125 @@
+{
+  "A": 192,
+  "S": {
+    "1": {
+      "old": {
+        "N": 192,
+        "edges": 18336,
+        "density": 1.0,
+        "diagonal": 192,
+        "learned_edges": 0,
+        "learnable_frac": 0.0,
+        "coef_min": 0.0,
+        "coef_max": 0.0,
+        "coef_mean_abs": 0.0
+      },
+      "dense": {
+        "N": 192,
+        "edges": 18336,
+        "density": 1.0,
+        "diagonal": 192,
+        "learned_edges": 0,
+        "learnable_frac": 0.0,
+        "coef_min": 0.0,
+        "coef_max": 0.0,
+        "coef_mean_abs": 0.0
+      }
+    },
+    "2": {
+      "old": {
+        "N": 384,
+        "edges": 73536,
+        "density": 1.0,
+        "diagonal": 384,
+        "learned_edges": 36864,
+        "learnable_frac": 0.5013,
+        "coef_min": -0.126,
+        "coef_max": 0.193,
+        "coef_mean_abs": 0.1595
+      },
+      "dense": {
+        "N": 384,
+        "edges": 73536,
+        "density": 1.0,
+        "diagonal": 384,
+        "learned_edges": 36864,
+        "learnable_frac": 0.5013,
+        "coef_min": -0.49,
+        "coef_max": 0.1408,
+        "coef_mean_abs": 0.1947
+      }
+    },
+    "3": {
+      "old": {
+        "N": 576,
+        "edges": 128928,
+        "density": 0.7786,
+        "diagonal": 576,
+        "learned_edges": 73728,
+        "learnable_frac": 0.5719,
+        "coef_min": -0.126,
+        "coef_max": 0.193,
+        "coef_mean_abs": 0.1595
+      },
+      "dense": {
+        "N": 576,
+        "edges": 165600,
+        "density": 1.0,
+        "diagonal": 576,
+        "learned_edges": 110592,
+        "learnable_frac": 0.6678,
+        "coef_min": -0.49,
+        "coef_max": 0.1408,
+        "coef_mean_abs": 0.1768
+      }
+    },
+    "4": {
+      "old": {
+        "N": 768,
+        "edges": 184512,
+        "density": 0.6265,
+        "diagonal": 768,
+        "learned_edges": 110592,
+        "learnable_frac": 0.5994,
+        "coef_min": -0.126,
+        "coef_max": 0.193,
+        "coef_mean_abs": 0.1595
+      },
+      "dense": {
+        "N": 768,
+        "edges": 294528,
+        "density": 1.0,
+        "diagonal": 768,
+        "learned_edges": 221184,
+        "learnable_frac": 0.751,
+        "coef_min": -0.49,
+        "coef_max": 0.1408,
+        "coef_mean_abs": 0.1678
+      }
+    },
+    "5": {
+      "old": {
+        "N": 960,
+        "edges": 240288,
+        "density": 0.522,
+        "diagonal": 960,
+        "learned_edges": 147456,
+        "learnable_frac": 0.6137,
+        "coef_min": -0.126,
+        "coef_max": 0.193,
+        "coef_mean_abs": 0.1595
+      },
+      "dense": {
+        "N": 960,
+        "edges": 460320,
+        "density": 1.0,
+        "diagonal": 960,
+        "learned_edges": 368640,
+        "learnable_frac": 0.8008,
+        "coef_min": -0.49,
+        "coef_max": 0.1408,
+        "coef_mean_abs": 0.1624
+      }
+    }
+  }
+}

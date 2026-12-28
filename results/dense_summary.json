@@ -1,0 +1,8 @@
+{
+  "dense": 3.9,
+  "dense_no_pair": 3.33,
+  "dense_rand": 2.6987,
+  "linear_greedy": 2.6287,
+  "old_full": 3.8675,
+  "old_no_uv": 3.1237
+}
